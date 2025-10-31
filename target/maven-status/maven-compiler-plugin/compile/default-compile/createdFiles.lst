@@ -1,0 +1,13 @@
+com\example\clinic\controller\AppointmentController.class
+com\example\clinic\repository\AppointmentRepository.class
+com\example\clinic\entity\Doctor.class
+com\example\clinic\service\PatientService.class
+com\example\clinic\controller\DoctorController.class
+com\example\clinic\repository\DoctorRepository.class
+com\example\clinic\repository\PatientRepository.class
+com\example\clinic\entity\Appointment.class
+com\example\clinic\service\AppointmentService.class
+com\example\clinic\service\DoctorService.class
+com\example\clinic\controller\PatientController.class
+com\example\clinic\entity\Patient.class
+com\example\clinic\DoctorPatientManagementApplication.class

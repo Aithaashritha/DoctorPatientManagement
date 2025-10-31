@@ -1,0 +1,13 @@
+D:\javaprojects\DoctorPatientManagement\src\main\java\com\example\clinic\controller\DoctorController.java
+D:\javaprojects\DoctorPatientManagement\src\main\java\com\example\clinic\entity\Doctor.java
+D:\javaprojects\DoctorPatientManagement\src\main\java\com\example\clinic\repository\AppointmentRepository.java
+D:\javaprojects\DoctorPatientManagement\src\main\java\com\example\clinic\entity\Patient.java
+D:\javaprojects\DoctorPatientManagement\src\main\java\com\example\clinic\service\PatientService.java
+D:\javaprojects\DoctorPatientManagement\src\main\java\com\example\clinic\DoctorPatientManagementApplication.java
+D:\javaprojects\DoctorPatientManagement\src\main\java\com\example\clinic\entity\Appointment.java
+D:\javaprojects\DoctorPatientManagement\src\main\java\com\example\clinic\repository\DoctorRepository.java
+D:\javaprojects\DoctorPatientManagement\src\main\java\com\example\clinic\repository\PatientRepository.java
+D:\javaprojects\DoctorPatientManagement\src\main\java\com\example\clinic\controller\AppointmentController.java
+D:\javaprojects\DoctorPatientManagement\src\main\java\com\example\clinic\service\DoctorService.java
+D:\javaprojects\DoctorPatientManagement\src\main\java\com\example\clinic\service\AppointmentService.java
+D:\javaprojects\DoctorPatientManagement\src\main\java\com\example\clinic\controller\PatientController.java
